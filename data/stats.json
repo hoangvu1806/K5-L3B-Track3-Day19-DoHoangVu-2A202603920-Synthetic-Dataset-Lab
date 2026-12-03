@@ -1,0 +1,18 @@
+{
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0.8,
+  "difficulty": "hard",
+  "start_seed": 0,
+  "num_tasks": 40,
+  "rollouts_per_task": 4,
+  "total_attempted": 160,
+  "api_errors": 0,
+  "valid_rollouts": 160,
+  "pass_count": 142,
+  "pass_rate": 0.8875,
+  "pass_after_dedupe": 106,
+  "fail_count": 18,
+  "tasks_all_pass": 24,
+  "tasks_mixed": 16,
+  "tasks_all_fail": 0
+}
