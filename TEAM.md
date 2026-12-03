@@ -8,7 +8,7 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 - Tên nhóm (`TenNhom`, không dấu, không khoảng trắng): `DoHoangVu` *(làm cá nhân)*
 - Lớp: `L3B`
-- Nơi nộp: Repo `K5-L3B-Day19-DoHoangVu-2A202603920-Synthetic-Dataset-Lab`
+- Nơi nộp: Repo `K5-L3B-Track3-Day19-DoHoangVu-2A202603920-Synthetic-Dataset-Lab`
 - Task chọn: Chia tiền nhậu kiểu "hội bạn oái oăm" (`env.py`)
 
 ## Thành viên
